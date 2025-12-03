@@ -1,0 +1,156 @@
+[{
+  "_id": {
+    "$oid": "688e4bf66b7aebf4990a56a7"
+  },
+  "english": "Hello",
+  "vietnam": "xin chao",
+  "createdAt": {
+    "$date": "2025-08-02T17:33:42.693Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-02T17:33:42.693Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "688e4bfb6b7aebf4990a56ab"
+  },
+  "english": "hi",
+  "vietnam": "chao",
+  "createdAt": {
+    "$date": "2025-08-02T17:33:47.985Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-02T17:33:47.985Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "688e4c036b7aebf4990a56af"
+  },
+  "english": "hellp",
+  "vietnam": "xin chao",
+  "createdAt": {
+    "$date": "2025-08-02T17:33:55.766Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-02T18:04:42.099Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "688e4c266b7aebf4990a56bb"
+  },
+  "english": "when",
+  "vietnam": "khi nao",
+  "createdAt": {
+    "$date": "2025-08-02T17:34:30.043Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-02T17:34:30.043Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "688e4c2f6b7aebf4990a56bf"
+  },
+  "english": "who",
+  "vietnam": "ai",
+  "createdAt": {
+    "$date": "2025-08-02T17:34:39.801Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-02T17:34:39.801Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "688e4c3a6b7aebf4990a56c3"
+  },
+  "english": "how",
+  "vietnam": "the nao",
+  "createdAt": {
+    "$date": "2025-08-02T17:34:50.420Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-02T17:34:50.420Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "688e4c426b7aebf4990a56c7"
+  },
+  "english": "while",
+  "vietnam": "trong khi",
+  "createdAt": {
+    "$date": "2025-08-02T17:34:58.264Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-02T17:34:58.264Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "688e4c4e6b7aebf4990a56cb"
+  },
+  "english": "i dont know",
+  "vietnam": "toi khong biet",
+  "createdAt": {
+    "$date": "2025-08-02T17:35:10.705Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-02T18:12:39.483Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "688e4c546b7aebf4990a56cf"
+  },
+  "english": "i know",
+  "vietnam": "toi biet ",
+  "createdAt": {
+    "$date": "2025-08-02T17:35:16.447Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-02T17:35:16.447Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "688e534d6b7aebf4990a5739"
+  },
+  "english": "hello",
+  "vietnam": "xinchao",
+  "createdAt": {
+    "$date": "2025-08-02T18:05:01.834Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-02T18:05:01.834Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "688e617a25656ec9cc6af182"
+  },
+  "english": "hihi",
+  "vietnam": "hi",
+  "createdAt": {
+    "$date": "2025-08-02T19:05:30.691Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-02T19:05:30.691Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "688e619225656ec9cc6af186"
+  },
+  "english": "hello",
+  "vietnam": "chao",
+  "createdAt": {
+    "$date": "2025-08-02T19:05:54.273Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-02T19:05:54.273Z"
+  }
+}]
